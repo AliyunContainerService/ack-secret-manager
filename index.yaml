@@ -2,6 +2,25 @@ apiVersion: v1
 entries:
   ack-secret-manager:
   - apiVersion: v1
+    appVersion: 0.6.9
+    created: "2026-11-30T07:39:20.864909957Z"
+    description: Provides external secret definitions for importing secret managed
+      in Alibaba Cloud KMS secret-manager
+    digest: 11460d7d68e6a76948116db4e3b6bc54cff90c9aea1f4747f34f3dfc039d0028
+    home: https://github.com/AliyunContainerService/ack-secret-manager
+    keywords:
+    - secret-manager
+    - secrets
+    - namespace:kube-system
+    - releaseName:ack-secret-manager
+    - arch:amd64,arm64
+    name: ack-secret-manager
+    sources:
+    - https://github.com/AliyunContainerService/ack-secret-manager
+    urls:
+    - https://aliyuncontainerservice.github.io/ack-secret-manager/ack-secret-manager-0.6.9.tgz
+    version: 0.6.9
+  - apiVersion: v1
     appVersion: 0.6.8
     created: "2026-11-03T12:12:49.229874606Z"
     description: Provides external secret definitions for importing secret managed
@@ -228,4 +247,4 @@ entries:
     urls:
     - https://aliyuncontainerservice.github.io/ack-secret-manager/ack-secret-manager-0.4.0.tgz
     version: 0.4.0
-generated: "2026-11-03T12:12:49.228572177Z"
+generated: "2026-11-30T07:39:20.863606125Z"
